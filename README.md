@@ -277,6 +277,8 @@ poc_validator/
 
 ### Alternate View
 ![UI](UI.png)
+---
+## Database Schema
 
 ```sql
 -- Master list of pre-approved docket IDs (loaded from your TMS / manifest)
