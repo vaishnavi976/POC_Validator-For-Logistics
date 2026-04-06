@@ -270,8 +270,13 @@ poc_validator/
 ```
 
 ---
+## 🖥️ Streamlit Dashboard UI
 
-## Database Schema
+### Main Dashboard
+![Dashboard UI](Dashboard%20UI.png)
+
+### Alternate View
+![UI](UI.png)
 
 ```sql
 -- Master list of pre-approved docket IDs (loaded from your TMS / manifest)
